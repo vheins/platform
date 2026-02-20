@@ -51,7 +51,7 @@
     "webpack": "^5.97.1",
     "webpack-bundle-analyzer": "^4.10.2",
     "webpack-cli": "^5.1.4",
-    "webpack-dev-server": "^4.11.1"
+    "webpack-dev-server": "^5.2.3"
   },
   "dependencies": {
     "@hcengineering/achievement": "^0.6.0",
@@ -285,6 +285,6 @@
     "@sentry/svelte": "^9.22.0",
     "posthog-js": "^1.246.0",
     "readable-stream": "^4.7.0",
-    "svelte": "^4.2.20"
+    "svelte": "^5.53.0"
   }
 }

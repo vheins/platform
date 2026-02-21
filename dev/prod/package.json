@@ -285,6 +285,6 @@
     "@sentry/svelte": "^9.22.0",
     "posthog-js": "^1.246.0",
     "readable-stream": "^4.7.0",
-    "svelte": "^4.2.20"
+    "svelte": "^5.53.1"
   }
 }

@@ -63,7 +63,7 @@
     "@hcengineering/retry": "^0.6.0",
     "fast-equals": "^5.2.2",
     "png-chunks-extract": "^1.0.0",
-    "svelte": "^4.2.20",
+    "svelte": "^5.53.2",
     "uuid": "^8.3.2",
     "yjs": "^13.6.23"
   },
